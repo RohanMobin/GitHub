@@ -12,57 +12,57 @@ build_property.EntryPointFilePath =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = week6_tutorial
 build_property.RootNamespace = week6_tutorial
-build_property.ProjectDir = C:\Users\ROHAN\source\repos\week6 tutorial\week6 tutorial\
+build_property.ProjectDir = C:\Users\ROHAN\Documents\GitHub\week6 tutorial\week6 tutorial\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 10.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\ROHAN\source\repos\week6 tutorial\week6 tutorial
+build_property.MSBuildProjectDirectory = C:\Users\ROHAN\Documents\GitHub\week6 tutorial\week6 tutorial
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/ROHAN/source/repos/week6 tutorial/week6 tutorial/Views/Home/Index.cshtml]
+[C:/Users/ROHAN/Documents/GitHub/week6 tutorial/week6 tutorial/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/ROHAN/source/repos/week6 tutorial/week6 tutorial/Views/Home/Privacy.cshtml]
+[C:/Users/ROHAN/Documents/GitHub/week6 tutorial/week6 tutorial/Views/Home/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/ROHAN/source/repos/week6 tutorial/week6 tutorial/Views/Index.cshtml]
+[C:/Users/ROHAN/Documents/GitHub/week6 tutorial/week6 tutorial/Views/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/ROHAN/source/repos/week6 tutorial/week6 tutorial/Views/My ID/DescribeMyself.cshtml]
+[C:/Users/ROHAN/Documents/GitHub/week6 tutorial/week6 tutorial/Views/My ID/DescribeMyself.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTXkgSURcRGVzY3JpYmVNeXNlbGYuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/ROHAN/source/repos/week6 tutorial/week6 tutorial/Views/Shared/Error.cshtml]
+[C:/Users/ROHAN/Documents/GitHub/week6 tutorial/week6 tutorial/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/ROHAN/source/repos/week6 tutorial/week6 tutorial/Views/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Users/ROHAN/Documents/GitHub/week6 tutorial/week6 tutorial/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/ROHAN/source/repos/week6 tutorial/week6 tutorial/Views/Student/Index.cshtml]
+[C:/Users/ROHAN/Documents/GitHub/week6 tutorial/week6 tutorial/Views/Student/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/ROHAN/source/repos/week6 tutorial/week6 tutorial/Views/Student/Welcome.cshtml]
+[C:/Users/ROHAN/Documents/GitHub/week6 tutorial/week6 tutorial/Views/Student/Welcome.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxXZWxjb21lLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/ROHAN/source/repos/week6 tutorial/week6 tutorial/Views/_ViewImports.cshtml]
+[C:/Users/ROHAN/Documents/GitHub/week6 tutorial/week6 tutorial/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/ROHAN/source/repos/week6 tutorial/week6 tutorial/Views/_ViewStart.cshtml]
+[C:/Users/ROHAN/Documents/GitHub/week6 tutorial/week6 tutorial/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/ROHAN/source/repos/week6 tutorial/week6 tutorial/Views/Shared/_Layout.cshtml]
+[C:/Users/ROHAN/Documents/GitHub/week6 tutorial/week6 tutorial/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-m2syhnlq12

@@ -8,6 +8,7 @@ namespace week6_tutorial.Controllers
         {
             return View();
         }
+        //here is the change//
         public IActionResult Welcome(string name, int numTimes = 1)
         {
             ViewData["Message"] = "Hello" + name;

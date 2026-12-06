@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\week6 tutorial.csproj": {}
+    "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\week6 tutorial.csproj": {}
   },
   "projects": {
-    "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\week6 tutorial.csproj": {
+    "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\week6 tutorial.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\week6 tutorial.csproj",
+        "projectUniqueName": "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\week6 tutorial.csproj",
         "projectName": "week6 tutorial",
-        "projectPath": "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\week6 tutorial.csproj",
+        "projectPath": "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\week6 tutorial.csproj",
         "packagesPath": "C:\\Users\\ROHAN\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\obj\\",
+        "outputPath": "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

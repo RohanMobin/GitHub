@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("week6 tutorial")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3fd008c2189be8b2d080a8197b2aff34f6ede5a2")]
 [assembly: System.Reflection.AssemblyProductAttribute("week6 tutorial")]
 [assembly: System.Reflection.AssemblyTitleAttribute("week6 tutorial")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

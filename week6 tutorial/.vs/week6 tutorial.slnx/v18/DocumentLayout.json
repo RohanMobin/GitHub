@@ -1,37 +1,37 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\",
+  "WorkspaceRootPath": "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|c:\\users\\rohan\\source\\repos\\week6 tutorial\\week6 tutorial\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|c:\\users\\rohan\\documents\\github\\week6 tutorial\\week6 tutorial\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|solutionrelative:week6 tutorial\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|c:\\users\\rohan\\source\\repos\\week6 tutorial\\week6 tutorial\\controllers\\myidcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|c:\\users\\rohan\\documents\\github\\week6 tutorial\\week6 tutorial\\controllers\\myidcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|solutionrelative:week6 tutorial\\controllers\\myidcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|c:\\users\\rohan\\source\\repos\\week6 tutorial\\week6 tutorial\\views\\my id\\describemyself.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|c:\\users\\rohan\\documents\\github\\week6 tutorial\\week6 tutorial\\views\\my id\\describemyself.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|solutionrelative:week6 tutorial\\views\\my id\\describemyself.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|c:\\users\\rohan\\source\\repos\\week6 tutorial\\week6 tutorial\\views\\student\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|c:\\users\\rohan\\documents\\github\\week6 tutorial\\week6 tutorial\\views\\student\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|solutionrelative:week6 tutorial\\views\\student\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|c:\\users\\rohan\\source\\repos\\week6 tutorial\\week6 tutorial\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|c:\\users\\rohan\\documents\\github\\week6 tutorial\\week6 tutorial\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|solutionrelative:week6 tutorial\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|c:\\users\\rohan\\source\\repos\\week6 tutorial\\week6 tutorial\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|c:\\users\\rohan\\documents\\github\\week6 tutorial\\week6 tutorial\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|solutionrelative:week6 tutorial\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|c:\\users\\rohan\\source\\repos\\week6 tutorial\\week6 tutorial\\views\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|c:\\users\\rohan\\documents\\github\\week6 tutorial\\week6 tutorial\\views\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|solutionrelative:week6 tutorial\\views\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|c:\\users\\rohan\\source\\repos\\week6 tutorial\\week6 tutorial\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|c:\\users\\rohan\\documents\\github\\week6 tutorial\\week6 tutorial\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{4112EF5B-4053-7727-59AB-6D65ABE4E85E}|week6 tutorial\\week6 tutorial.csproj|solutionrelative:week6 tutorial\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
@@ -48,37 +48,35 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "DescribeMyself.cshtml",
-              "DocumentMoniker": "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\Views\\My ID\\DescribeMyself.cshtml",
+              "DocumentMoniker": "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\Views\\My ID\\DescribeMyself.cshtml",
               "RelativeDocumentMoniker": "week6 tutorial\\Views\\My ID\\DescribeMyself.cshtml",
-              "ToolTip": "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\Views\\My ID\\DescribeMyself.cshtml",
+              "ToolTip": "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\Views\\My ID\\DescribeMyself.cshtml",
               "RelativeToolTip": "week6 tutorial\\Views\\My ID\\DescribeMyself.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-02T01:41:29.348Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "MyIdController.cs",
-              "DocumentMoniker": "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\Controllers\\MyIdController.cs",
+              "DocumentMoniker": "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\Controllers\\MyIdController.cs",
               "RelativeDocumentMoniker": "week6 tutorial\\Controllers\\MyIdController.cs",
-              "ToolTip": "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\Controllers\\MyIdController.cs",
+              "ToolTip": "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\Controllers\\MyIdController.cs",
               "RelativeToolTip": "week6 tutorial\\Controllers\\MyIdController.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAAwAoAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T01:23:59.987Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "Welcome.cshtml",
-              "DocumentMoniker": "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\Views\\Student\\Welcome.cshtml",
+              "DocumentMoniker": "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\Views\\Student\\Welcome.cshtml",
               "RelativeDocumentMoniker": "week6 tutorial\\Views\\Student\\Welcome.cshtml",
-              "ToolTip": "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\Views\\Student\\Welcome.cshtml",
+              "ToolTip": "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\Views\\Student\\Welcome.cshtml",
               "RelativeToolTip": "week6 tutorial\\Views\\Student\\Welcome.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -89,9 +87,9 @@
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\Views\\Shared\\_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "week6 tutorial\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "week6 tutorial\\Views\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAAA8AAAAAAAAAAAAAABoAAAB8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -102,9 +100,9 @@
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\Views\\Student\\Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\Views\\Student\\Index.cshtml",
               "RelativeDocumentMoniker": "week6 tutorial\\Views\\Student\\Index.cshtml",
-              "ToolTip": "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\Views\\Student\\Index.cshtml",
               "RelativeToolTip": "week6 tutorial\\Views\\Student\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -115,9 +113,9 @@
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\Views\\Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\Views\\Index.cshtml",
               "RelativeDocumentMoniker": "week6 tutorial\\Views\\Index.cshtml",
-              "ToolTip": "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\Views\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\Views\\Index.cshtml",
               "RelativeToolTip": "week6 tutorial\\Views\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -128,9 +126,9 @@
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\Views\\_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "week6 tutorial\\Views\\_ViewImports.cshtml",
-              "ToolTip": "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\Views\\_ViewImports.cshtml",
               "RelativeToolTip": "week6 tutorial\\Views\\_ViewImports.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -141,11 +139,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "StudentController.cs",
-              "DocumentMoniker": "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\Controllers\\StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\Controllers\\StudentController.cs",
               "RelativeDocumentMoniker": "week6 tutorial\\Controllers\\StudentController.cs",
-              "ToolTip": "C:\\Users\\ROHAN\\source\\repos\\week6 tutorial\\week6 tutorial\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\ROHAN\\Documents\\GitHub\\week6 tutorial\\week6 tutorial\\Controllers\\StudentController.cs",
               "RelativeToolTip": "week6 tutorial\\Controllers\\StudentController.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAoAAABCAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA+wAoAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T00:10:13.515Z",
               "EditorCaption": "",
